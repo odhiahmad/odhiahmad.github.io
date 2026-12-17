@@ -30,6 +30,10 @@ export const viewport: Viewport = {
   viewportFit: "cover",
 };
 
+// Short text for link previews (Threads, WhatsApp, X).
+const SHARE_DESC =
+  "Founder Loka Kasir dan pembuat PasteDeck, LeanPDF, Rapih, dan Taman Ceria. Lihat proyek, pengalaman, dan CV saya.";
+
 export const metadata: Metadata = {
   metadataBase: new URL(SITE.url),
   title: {
@@ -43,6 +47,8 @@ export const metadata: Metadata = {
     "Software Engineer Indonesia",
     "Golang Developer",
     "Flutter Developer",
+    "iOS Developer",
+    "Swift Developer",
     "React Developer",
     "React Native Developer",
     "Loka Kasir",
@@ -60,16 +66,16 @@ export const metadata: Metadata = {
     url: SITE.url,
     siteName: SITE.name,
     title: "Odhi Ahmad Hidayat — Founder & Developer, Loka Kasir",
-    description: SITE.descEn,
+    description: SHARE_DESC,
     locale: "id_ID",
     alternateLocale: ["en_US"],
-    images: [{ url: "/og.png", width: 1200, height: 630, alt: SITE.name }],
+    images: [{ url: "/og-2026.png", width: 1200, height: 630, alt: SITE.name }],
   },
   twitter: {
     card: "summary_large_image",
     title: "Odhi Ahmad Hidayat — Founder & Developer, Loka Kasir",
-    description: SITE.descEn,
-    images: ["/og.png"],
+    description: SHARE_DESC,
+    images: ["/og-2026.png"],
   },
   robots: {
     index: true,
@@ -93,9 +99,9 @@ const jsonLd = {
   url: SITE.url,
   email: `mailto:${SITE.email}`,
   jobTitle: "Founder & Developer, Loka Kasir",
-  image: `${SITE.url}/og.png`,
+  image: `${SITE.url}/og-2026.png`,
   sameAs: [SITE.github, "https://www.lokakasir.id", "https://www.kreativitasinergi.com"],
-  knowsAbout: ["Go", "Flutter", "React", "React Native", "Next.js", "PostgreSQL", "Point of Sale"],
+  knowsAbout: ["Go", "Flutter", "Swift", "React", "React Native", "Next.js", "PostgreSQL", "Point of Sale"],
   address: { "@type": "PostalAddress", addressCountry: "ID" },
   founder: { "@type": "Organization", name: "Loka Kasir", url: "https://www.lokakasir.id" },
   worksFor: { "@type": "Organization", name: "Loka Kasir", url: "https://www.lokakasir.id" },

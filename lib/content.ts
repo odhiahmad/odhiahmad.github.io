@@ -8,9 +8,9 @@ export const SITE = {
   wa: "6285272993360",
   github: "https://github.com/odhiahmad",
   descId:
-    "Odhi Ahmad Hidayat — founder & developer Loka Kasir (lokakasir.id), aplikasi kasir untuk UMKM Indonesia. Full stack developer yang membangun aplikasi Android, iOS, dan Web dengan Go, Flutter, React, dan React Native. Berpengalaman di fintech, pemerintahan, kesehatan, dan retail.",
+    "Odhi Ahmad Hidayat — founder & developer Loka Kasir (lokakasir.id), aplikasi kasir untuk UMKM Indonesia. Full stack developer yang membangun aplikasi Android, iOS, dan Web dengan Go, Flutter, Swift, React, dan React Native. Berpengalaman di fintech, pemerintahan, kesehatan, dan retail.",
   descEn:
-    "Odhi Ahmad Hidayat — founder & developer of Loka Kasir (lokakasir.id), a point-of-sale app for Indonesian small businesses. Full stack developer building Android, iOS, and Web apps with Go, Flutter, React, and React Native. Experienced across fintech, government, healthcare, and retail.",
+    "Odhi Ahmad Hidayat — founder & developer of Loka Kasir (lokakasir.id), a point-of-sale app for Indonesian small businesses. Full stack developer building Android, iOS, and Web apps with Go, Flutter, Swift, React, and React Native. Experienced across fintech, government, healthcare, and retail.",
 };
 
 export type ProjectLink = { href: string; labelId: string; labelEn: string };
@@ -26,6 +26,62 @@ export type Project = {
 };
 
 export const PROJECTS: Project[] = [
+  {
+    id: "pastedeck",
+    title: "PasteDeck",
+    year: "@2026",
+    tagKey: "p.pd.tag",
+    descKey: "p.pd.desc",
+    link: { href: "https://apps.apple.com/app/id6841028519", labelId: "App Store", labelEn: "App Store" },
+    tags: ["Swift", "SwiftUI", "AppKit", "CloudKit"],
+    images: [
+      { src: "/assets/pastedeck-1.jpg", alt: "PasteDeck — screenshot App Store 1" },
+      { src: "/assets/pastedeck-2.jpg", alt: "PasteDeck — screenshot App Store 2" },
+      { src: "/assets/pastedeck-3.jpg", alt: "PasteDeck — screenshot App Store 3" },
+    ],
+  },
+  {
+    id: "leanpdf",
+    title: "LeanPDF",
+    year: "@2026",
+    tagKey: "p.lp.tag",
+    descKey: "p.lp.desc",
+    link: { href: "https://apps.apple.com/app/id6843338624", labelId: "App Store", labelEn: "App Store" },
+    tags: ["Swift", "SwiftUI", "PDFKit", "StoreKit 2"],
+    images: [
+      { src: "/assets/leanpdf-1.jpg", alt: "LeanPDF — screenshot App Store 1" },
+      { src: "/assets/leanpdf-2.jpg", alt: "LeanPDF — screenshot App Store 2" },
+      { src: "/assets/leanpdf-3.jpg", alt: "LeanPDF — screenshot App Store 3" },
+    ],
+  },
+  {
+    id: "rapih",
+    title: "Rapih",
+    year: "@2026",
+    tagKey: "p.rp.tag",
+    descKey: "p.rp.desc",
+    link: { href: "https://apps.apple.com/app/id6843243858", labelId: "App Store", labelEn: "App Store" },
+    tags: ["Swift", "SwiftUI", "Vision", "StoreKit 2"],
+    images: [
+      { src: "/assets/rapih-1.jpg", alt: "Rapih — screenshot App Store 1" },
+      { src: "/assets/rapih-2.jpg", alt: "Rapih — screenshot App Store 2" },
+      { src: "/assets/rapih-3.jpg", alt: "Rapih — screenshot App Store 3" },
+    ],
+  },
+  {
+    id: "taman-ceria",
+    title: "Taman Ceria",
+    year: "@2026",
+    tagKey: "p.tc.tag",
+    descKey: "p.tc.desc",
+    link: { href: "https://apps.apple.com/app/id6843505800", labelId: "App Store", labelEn: "App Store" },
+    tags: ["Godot 4", "GDScript"],
+    images: [
+      { src: "/assets/taman-ceria-1.jpg", alt: "Taman Ceria — screenshot App Store 1" },
+      { src: "/assets/taman-ceria-2.jpg", alt: "Taman Ceria — screenshot App Store 2" },
+      { src: "/assets/taman-ceria-3.jpg", alt: "Taman Ceria — screenshot App Store 3" },
+    ],
+  },
   {
     id: "sissi-accounting",
     title: "Sissi Accounting",
@@ -223,9 +279,9 @@ export const PROJECTS: Project[] = [
 
 export const SKILLS: { key: string; items: string[] }[] = [
   { key: "skill.g.be", items: ["Go (Gin)", "Node.js / Express", "Laravel / PHP", "REST API", "JWT Auth"] },
-  { key: "skill.g.mob", items: ["Flutter & Dart", "React Native", "Riverpod", "Redux", "Firebase"] },
+  { key: "skill.g.mob", items: ["Flutter & Dart", "React Native", "Swift / SwiftUI", "Kotlin", "Riverpod", "Redux", "Firebase"] },
   { key: "skill.g.web", items: ["React", "TypeScript", "Next.js", "Vue.js", "Zustand", "Tailwind CSS"] },
-  { key: "skill.g.data", items: ["PostgreSQL", "MySQL", "Redis", "SQLite", "Git", "GitLab CI/CD"] },
+  { key: "skill.g.data", items: ["PostgreSQL", "MySQL", "Redis", "SQLite", "Git", "GitLab CI/CD", "GitHub Actions"] },
 ];
 
 
@@ -243,6 +299,7 @@ export type CvItem = {
 
 export const CV: CvItem[] = [
   { dateKey: "cv.1.date", title: "Founder & Full Stack Developer", placeKey: "cv.1.place", descKey: "cv.1.desc", liKeys: ["cv.1.li1", "cv.1.li2", "cv.1.li3", "cv.1.li4"] },
+  { dateKey: "cv.ios.date", titleKey: "cv.ios.title", placeKey: "cv.ios.place", descKey: "cv.ios.desc" },
   { dateKey: "cv.2.date", titleKey: "cv.2.title", place: "BTPN Syariah", descKey: "cv.2.desc", liKeys: ["cv.2.li1", "cv.2.li2", "cv.2.li3"] },
   { dateKey: "cv.3.date", titleKey: "cv.3.title", place: "Sagara Technology", liKeys: ["cv.3.li1", "cv.3.li2"] },
   { dateKey: "cv.4.date", titleKey: "cv.4.title", place: "Binar Academy", descKey: "cv.4.desc" },
