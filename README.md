@@ -35,12 +35,12 @@ Aktifkan sekali: **repo Settings → Pages → Source: GitHub Actions**.
 
 ## CV PDF dan gambar preview
 
-Sumber CV ada di `scripts/cv/cv.html`, gambar preview link di `scripts/cv/og.html`. Setelah diubah, jalankan (butuh Google Chrome, macOS):
+Sumber CV ada di `scripts/cv/cv-id.html` dan `cv-en.html`, dengan gaya bersama di `cv.css`. Ubah kedua bahasa bersamaan (dua halaman A4, isi yang kepanjangan akan terpotong), gambar preview link di `scripts/cv/og.html`. Setelah diubah, jalankan (butuh Google Chrome, macOS):
 
 ```bash
 scripts/cv/build.sh
 ```
 
-Hasilnya `public/cv-odhi-ahmad.pdf`, `public/og-cv.png`, dan `public/apple-touch-icon.png`.
+Hasilnya `public/cv-odhi-ahmad.pdf` (Inggris), `public/cv-odhi-ahmad-id.pdf` (Indonesia), `public/og-cv.png`, dan `public/apple-touch-icon.png`.
 
 Versi lama (single-file HTML) disimpan sebagai `legacy-index.html.bak`.

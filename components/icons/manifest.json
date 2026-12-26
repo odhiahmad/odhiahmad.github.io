@@ -101,6 +101,20 @@
       "group": "contact",
       "tags": [],
       "component": "CodeIcon"
+    },
+    {
+      "name": "phone",
+      "label": "Phone",
+      "group": "contact",
+      "tags": [],
+      "component": "PhoneIcon"
+    },
+    {
+      "name": "pin",
+      "label": "Location",
+      "group": "contact",
+      "tags": [],
+      "component": "PinIcon"
     }
   ]
 }

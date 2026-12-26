@@ -25,7 +25,7 @@ One person who designs, builds, and ships whole products: Go backend, Flutter an
 
 ## Evidence on Hand
 - Live: lokakasir.id, five App Store apps including Loka Kasir, four Google Play apps, four Sissi products.
-- Real screenshots in `public/assets/`; CV PDF in `public/cv-odhi-ahmad.pdf`.
+- Real screenshots in `public/assets/`; CV PDFs in `public/cv-odhi-ahmad.pdf` (English) and `public/cv-odhi-ahmad-id.pdf` (Indonesian).
 - No testimonials, download counts, or revenue figures. Do not invent them.
 
 ## Product Principles

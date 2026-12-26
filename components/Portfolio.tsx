@@ -136,7 +136,7 @@ function Hero() {
           <h1>{t(UI.heroTitle)}</h1>
           <p className="mt-6 max-w-[34rem] text-lg leading-[1.55] text-on-table-soft">{t(UI.heroSub)}</p>
           <div className="no-print mt-8 flex flex-wrap gap-3">
-            <a href={SITE.cv} download className="btn btn-main">
+            <a href={t(SITE.cv)} download className="btn btn-main">
               <DownloadIcon size={20} /> {t(UI.cvDownload)}
             </a>
             <a href="#loka" className="btn btn-quiet">
@@ -351,7 +351,7 @@ function Experience() {
       <div className="wrap">
         <div className="flex flex-wrap items-end justify-between gap-4">
           <h2>{t(UI.cvTitle)}</h2>
-          <a href={SITE.cv} download className="link no-print">
+          <a href={t(SITE.cv)} download className="link no-print">
             <DownloadIcon size={18} /> {t(UI.cvDownload)}
           </a>
         </div>

@@ -116,6 +116,7 @@ Controls 12px, screenshots 14px, app panels 24px. The bill has a torn zigzag edg
 - **Project row:** a native `details` element with thumbnail, name, type, and year. Opens to the story, link, and screenshots.
 - **Viewer:** a native modal `dialog`. Arrow keys move between images, Esc closes, focus returns to the thumbnail.
 - **Bill:** counts come from `TALLY` in `lib/content.ts`. It prints once when scrolled into view.
+- **CV PDF:** two A4 pages in each language, from `scripts/cv/cv-en.html` and `cv-id.html`. Green header, 33mm date column, 9.3pt body, and real app icons for the App Store apps. Keep one reading order and native list markers, so CV readers extract the text correctly.
 - **Icons:** the set in `components/icons`, colored by `currentColor`.
 
 Motion uses one easing, `cubic-bezier(0.22, 1, 0.36, 1)`, except the bill, which prints in steps. All of it is off under reduced motion, and no content waits for it to become visible.

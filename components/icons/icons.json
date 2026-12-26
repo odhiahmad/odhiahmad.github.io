@@ -357,6 +357,48 @@
           "d": "M13.500 5l-3 14"
         }
       ]
+    },
+    {
+      "name": "phone",
+      "label": "Phone",
+      "group": "contact",
+      "tags": [],
+      "shapes": [
+        {
+          "tone": "line",
+          "type": "rect",
+          "x": 6.5,
+          "y": 3,
+          "width": 11,
+          "height": 18,
+          "rx": 2.5
+        },
+        {
+          "tone": "line",
+          "type": "path",
+          "d": "M10.5 17.5h3"
+        }
+      ]
+    },
+    {
+      "name": "pin",
+      "label": "Location",
+      "group": "contact",
+      "tags": [],
+      "shapes": [
+        {
+          "tone": "line",
+          "type": "path",
+          "d": "M12 21c4.300-4.300 6.500-7.800 6.500-10.900a6.500 6.500 0 0 0-13 0C5.500 13.200 7.700 16.700 12 21z"
+        },
+        {
+          "tone": "line",
+          "type": "circle",
+          "cx": 12,
+          "cy": 10,
+          "r": 2.25
+        }
+      ]
     }
   ]
 }

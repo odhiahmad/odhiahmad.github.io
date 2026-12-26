@@ -9,7 +9,7 @@ export const SITE = {
   waLabel: "0852-7299-3360",
   github: "https://github.com/odhiahmad",
   loka: "https://www.lokakasir.id/",
-  cv: "/cv-odhi-ahmad.pdf",
+  cv: { id: "/cv-odhi-ahmad-id.pdf", en: "/cv-odhi-ahmad.pdf" } as T,
   desc: "Odhi Ahmad Hidayat, founder dan developer Loka Kasir (lokakasir.id), aplikasi kasir untuk UMKM Indonesia. Full stack developer yang membangun aplikasi Android, iOS, dan web dengan Go, Flutter, Swift, React, dan React Native untuk fintech, pemerintahan, kesehatan, dan retail.",
 };
 

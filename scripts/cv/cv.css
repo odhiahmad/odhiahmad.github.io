@@ -1,0 +1,48 @@
+/* Static font files: the variable web font breaks words when a CV reader extracts the text. */
+@font-face { font-family: "Plus Jakarta Sans"; font-weight: 400; src: url(fonts/plus-jakarta-sans-400.ttf); }
+@font-face { font-family: "Plus Jakarta Sans"; font-weight: 600; src: url(fonts/plus-jakarta-sans-600.ttf); }
+@page { size: A4; margin: 0; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+body { font: 400 9.3pt/1.43 "Plus Jakarta Sans", Arial, sans-serif; color: #12201b; }
+/* Two fixed A4 sheets. Content that outgrows a sheet must be moved by hand. */
+.page { width: 210mm; height: 297mm; padding: 0 17mm; overflow: hidden; }
+.page + .page { break-before: page; padding-top: 13mm; }
+a { color: #0f5e45; text-decoration: underline; text-decoration-color: #a9c7bb; text-underline-offset: 2pt; text-decoration-thickness: 0.6pt; }
+ul, dl { list-style: none; }
+b { font-weight: 600; }
+p, li, dd { text-wrap: pretty; }
+
+header { margin: 0 -17mm; padding: 16mm 17mm 10mm; background: #0f4b39; color: #fff; }
+h1 { font-size: 32pt; font-weight: 600; line-height: 1.05; letter-spacing: -0.03em; }
+.role { margin-top: 2mm; font-size: 12.5pt; line-height: 1.35; color: #c8dcd2; }
+.contact { display: grid; grid-template-columns: repeat(3, auto); justify-content: start; gap: 1.6mm 11mm; margin-top: 7mm; }
+.contact li { display: flex; align-items: center; gap: 2mm; }
+.contact a { color: #fff; text-decoration: none; }
+.contact svg { width: 4mm; height: 4mm; flex: none; fill: none; stroke: #c8dcd2; stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; }
+
+section { margin-top: 5.2mm; }
+header + section { margin-top: 7mm; }
+.page + .page > section:first-child { margin-top: 0; }
+h2 { padding-bottom: 1.6mm; margin-bottom: 2.6mm; border-bottom: 0.75pt solid #cfdbd5; font-size: 13pt; font-weight: 600; line-height: 1.2; letter-spacing: -0.01em; color: #0f4b39; }
+h3 { font-size: 10.5pt; font-weight: 600; line-height: 1.35; }
+.lead { padding-left: 37mm; }
+.row { display: grid; grid-template-columns: 33mm 1fr; column-gap: 4mm; }
+.head h3, .head p { display: inline; }
+.head p { margin-left: 1.5mm; }
+.row + .row { margin-top: 2.9mm; }
+/* The date stays before the title in the source, so CV readers match it to the right job. */
+.main { grid-column: 2; grid-row: 1; }
+.rail { grid-column: 1; grid-row: 1; padding-top: 0.3mm; color: #51615a; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.org { color: #51615a; }
+article ul:not(.apps) { margin-top: 1mm; }
+/* Native markers. A positioned bullet would move the text after everything else in the PDF. */
+article ul:not(.apps) { list-style: disc; padding-left: 3.8mm; }
+article ul:not(.apps) li::marker { color: #0f5e45; }
+article li + li { margin-top: 0.7mm; }
+.apps { margin-top: 2mm; }
+.apps li { display: grid; grid-template-columns: 9.5mm 1fr; gap: 3.5mm; align-items: start; }
+.apps li + li { margin-top: 2.2mm; }
+.apps img { display: block; width: 9.5mm; height: 9.5mm; margin-top: 0.5mm; border-radius: 2.2mm; }
+dl .row + .row { margin-top: 1.4mm; }
+dl .rail { padding-top: 0; }
