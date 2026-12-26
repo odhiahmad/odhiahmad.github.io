@@ -6,3 +6,6 @@
 next-env.d.ts
 .DS_Store
 .vercel
+
+# Local design tool output
+.impeccable/

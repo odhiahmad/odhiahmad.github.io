@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { JetBrains_Mono, Plus_Jakarta_Sans } from "next/font/google";
+import { Plus_Jakarta_Sans } from "next/font/google";
 import "./globals.css";
 import { LangProvider } from "@/components/lang";
 import { SITE } from "@/lib/content";
@@ -9,21 +9,11 @@ import { SITE } from "@/lib/content";
 const jakarta = Plus_Jakarta_Sans({
   subsets: ["latin"],
   display: "swap",
-  weight: ["400", "500", "600", "700", "800"],
   variable: "--font-jakarta",
-});
-const mono = JetBrains_Mono({
-  subsets: ["latin"],
-  display: "swap",
-  weight: ["400", "500"],
-  variable: "--font-mono-face",
 });
 
 export const viewport: Viewport = {
-  themeColor: [
-    { media: "(prefers-color-scheme: light)", color: "#f6f5f1" },
-    { media: "(prefers-color-scheme: dark)", color: "#141412" },
-  ],
+  themeColor: "#0f4b39",
   colorScheme: "light dark",
   width: "device-width",
   initialScale: 1,
@@ -32,15 +22,15 @@ export const viewport: Viewport = {
 
 // Short text for link previews (Threads, WhatsApp, X).
 const SHARE_DESC =
-  "Founder Loka Kasir dan pembuat PasteDeck, LeanPDF, Rapih, dan Taman Ceria. Lihat proyek, pengalaman, dan CV saya.";
+  "Founder Loka Kasir, pembuat PasteDeck, LeanPDF, Rapih, Taman Ceria, dan Sissi Billing. Lihat proyek, pengalaman, dan CV saya.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE.url),
   title: {
-    default: "Odhi Ahmad Hidayat — Founder & Developer, Loka Kasir",
+    default: "Odhi Ahmad Hidayat, Founder & Developer Loka Kasir",
     template: "%s · Odhi Ahmad Hidayat",
   },
-  description: SITE.descId,
+  description: SITE.desc,
   keywords: [
     "Odhi Ahmad Hidayat",
     "Full Stack Developer",
@@ -55,6 +45,8 @@ export const metadata: Metadata = {
     "lokakasir.id",
     "Founder Loka Kasir",
     "Aplikasi Kasir UMKM",
+    "Sissi Billing",
+    "Sissi Accounting",
     "Kreativita Sinergi",
     "Portfolio",
   ],
@@ -65,31 +57,24 @@ export const metadata: Metadata = {
     type: "profile",
     url: SITE.url,
     siteName: SITE.name,
-    title: "Odhi Ahmad Hidayat — Founder & Developer, Loka Kasir",
+    title: "Odhi Ahmad Hidayat, Founder & Developer Loka Kasir",
     description: SHARE_DESC,
     locale: "id_ID",
     alternateLocale: ["en_US"],
-    images: [{ url: "/og-2026.png", width: 1200, height: 630, alt: SITE.name }],
+    images: [{ url: "/og-cv.png", width: 1200, height: 630, alt: SITE.name }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Odhi Ahmad Hidayat — Founder & Developer, Loka Kasir",
+    title: "Odhi Ahmad Hidayat, Founder & Developer Loka Kasir",
     description: SHARE_DESC,
-    images: ["/og-2026.png"],
+    images: ["/og-cv.png"],
   },
   robots: {
     index: true,
     follow: true,
     googleBot: { index: true, follow: true, "max-image-preview": "large" },
   },
-  icons: {
-    icon: [
-      {
-        url:
-          "data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 rx=%2222%22 fill=%22%231b1a17%22/><text x=%2250%22 y=%2266%22 font-size=%2244%22 font-family=%22monospace%22 font-weight=%22700%22 fill=%22%23f0804a%22 text-anchor=%22middle%22>%3C/%3E</text></svg>",
-      },
-    ],
-  },
+  icons: { icon: [{ url: "/favicon.svg", type: "image/svg+xml" }], apple: "/apple-touch-icon.png" },
 };
 
 const jsonLd = {
@@ -99,7 +84,7 @@ const jsonLd = {
   url: SITE.url,
   email: `mailto:${SITE.email}`,
   jobTitle: "Founder & Developer, Loka Kasir",
-  image: `${SITE.url}/og-2026.png`,
+  image: `${SITE.url}/og-cv.png`,
   sameAs: [SITE.github, "https://www.lokakasir.id", "https://www.kreativitasinergi.com"],
   knowsAbout: ["Go", "Flutter", "Swift", "React", "React Native", "Next.js", "PostgreSQL", "Point of Sale"],
   address: { "@type": "PostalAddress", addressCountry: "ID" },
@@ -109,7 +94,7 @@ const jsonLd = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="id" className={`${jakarta.variable} ${mono.variable}`}>
+    <html lang="id" className={jakarta.variable}>
       <head>
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       </head>

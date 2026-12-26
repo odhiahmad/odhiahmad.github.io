@@ -1,0 +1,106 @@
+{
+  "name": "@odhi/icons",
+  "style": "cv-line",
+  "framework": "react",
+  "grid": 24,
+  "icons": [
+    {
+      "name": "external",
+      "label": "Open link",
+      "group": "action",
+      "tags": [],
+      "component": "ExternalIcon"
+    },
+    {
+      "name": "download",
+      "label": "Download",
+      "group": "action",
+      "tags": [],
+      "component": "DownloadIcon"
+    },
+    {
+      "name": "mail",
+      "label": "Email",
+      "group": "contact",
+      "tags": [],
+      "component": "MailIcon"
+    },
+    {
+      "name": "chat",
+      "label": "WhatsApp chat",
+      "group": "contact",
+      "tags": [],
+      "component": "ChatIcon"
+    },
+    {
+      "name": "menu",
+      "label": "Menu",
+      "group": "action",
+      "tags": [],
+      "component": "MenuIcon"
+    },
+    {
+      "name": "close",
+      "label": "Close",
+      "group": "action",
+      "tags": [],
+      "component": "CloseIcon"
+    },
+    {
+      "name": "chevron-down",
+      "label": "Expand",
+      "group": "action",
+      "tags": [],
+      "component": "ChevronDownIcon"
+    },
+    {
+      "name": "chevron-left",
+      "label": "Previous",
+      "group": "action",
+      "tags": [],
+      "component": "ChevronLeftIcon"
+    },
+    {
+      "name": "chevron-right",
+      "label": "Next",
+      "group": "action",
+      "tags": [],
+      "component": "ChevronRightIcon"
+    },
+    {
+      "name": "server",
+      "label": "Backend",
+      "group": "product",
+      "tags": [],
+      "component": "ServerIcon"
+    },
+    {
+      "name": "cashier",
+      "label": "Cashier app",
+      "group": "product",
+      "tags": [],
+      "component": "CashierIcon"
+    },
+    {
+      "name": "dashboard",
+      "label": "Dashboard",
+      "group": "product",
+      "tags": [],
+      "component": "DashboardIcon"
+    },
+    {
+      "name": "globe",
+      "label": "Website",
+      "group": "product",
+      "tags": [],
+      "component": "GlobeIcon"
+    },
+    {
+      "name": "code",
+      "label": "Source code",
+      "group": "contact",
+      "tags": [],
+      "component": "CodeIcon"
+    }
+  ]
+}

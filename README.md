@@ -1,4 +1,4 @@
-# odhiahmad.github.io — Portfolio
+# odhiahmad.github.io
 
 Portfolio & CV Odhi Ahmad Hidayat. Dibangun dengan **Next.js 15 (App Router) + Tailwind CSS v4**, dua bahasa (ID/EN), dengan SEO lengkap (metadata, Open Graph, Twitter card, JSON-LD `Person`, `sitemap.xml`, `robots.txt`).
 
@@ -26,9 +26,21 @@ Aktifkan sekali: **repo Settings → Pages → Source: GitHub Actions**.
 
 ## Mengubah konten
 
-- Teks dua bahasa: `lib/dict.ts`
-- Daftar proyek, skill, stat, timeline CV: `lib/content.ts`
-- Screenshot: `public/assets/`, CV PDF: `public/cv-odhi-ahmad.pdf`
-- URL kanonik & identitas SEO: `SITE` di `lib/content.ts`
+- Proyek, aplikasi, produk Sissi, pengalaman, dan skill: `lib/content.ts`. Jumlah proyek di nota (bagian kontak) dihitung otomatis dari sini
+- Teks antarmuka dua bahasa: `lib/dict.ts`
+- Identitas dan URL kanonik: `SITE` di `lib/content.ts`
+- Screenshot: `public/assets/`. Nama file yang memuat `{lang}` di `content.ts` punya versi `-id` dan `-en`
+- Warna, huruf, dan komponen: `app/globals.css`, aturannya di `DESIGN.md`
+- Ikon: sumbernya `components/icons/icons.json`, hasil build di `components/icons/src`
+
+## CV PDF dan gambar preview
+
+Sumber CV ada di `scripts/cv/cv.html`, gambar preview link di `scripts/cv/og.html`. Setelah diubah, jalankan (butuh Google Chrome, macOS):
+
+```bash
+scripts/cv/build.sh
+```
+
+Hasilnya `public/cv-odhi-ahmad.pdf`, `public/og-cv.png`, dan `public/apple-touch-icon.png`.
 
 Versi lama (single-file HTML) disimpan sebagai `legacy-index.html.bak`.

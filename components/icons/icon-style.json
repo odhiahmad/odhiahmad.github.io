@@ -1,0 +1,71 @@
+{
+  "name": "cv-line",
+  "grid": 24,
+  "live": 20,
+  "paint": "stroke",
+  "prefix": "ic",
+  "stroke": {
+    "width": 1.75,
+    "linecap": "round",
+    "linejoin": "round"
+  },
+  "radius": {
+    "outer": 2.5,
+    "inner": 1
+  },
+  "tones": {
+    "line": {
+      "fallbackOpacity": 1
+    }
+  },
+  "palette": {
+    "light": {
+      "default": {
+        "line": "#51615A"
+      },
+      "active": {
+        "line": "#0F5E45"
+      }
+    },
+    "dark": {
+      "default": {
+        "line": "#9DB0A7"
+      },
+      "active": {
+        "line": "#FFC533"
+      }
+    }
+  },
+  "sizes": [
+    16,
+    20,
+    24
+  ],
+  "darkMode": "media",
+  "context": {
+    "font": "'Plus Jakarta Sans', sans-serif",
+    "radius": 12,
+    "brand": "#0F4B39",
+    "onBrand": "#FFFFFF",
+    "surface": "#FFFFFF",
+    "sidebar": "#F1F5F2",
+    "text": "#12201B",
+    "border": "#DDE5E0",
+    "surfaceDark": "#0C1512",
+    "sidebarDark": "#13201B",
+    "textDark": "#E8EFEB",
+    "borderDark": "#24332D"
+  },
+  "rationale": [
+    {
+      "decision": "outline, 1.75 stroke, round caps",
+      "because": "matches the rounded terminals and medium weight of Plus Jakarta Sans",
+      "source": "app/layout.tsx"
+    },
+    {
+      "decision": "single currentColor tone",
+      "because": "icons follow the text role next to them in light, dark, and on the green ground",
+      "source": "app/globals.css"
+    }
+  ]
+}
